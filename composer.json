@@ -17,8 +17,8 @@
             "role": "Developer"
         },
         {
-            "name": "Boubazine mohammed",
-            "email": "mohamedtorino161@gmail.com",
+            "name": "Mohammed Boubazine",
+            "email": "contact@medboubazine.dev",
             "role": "Developer"
         }
     ],
@@ -26,7 +26,6 @@
         "php": "^8.4",
         "guzzlehttp/guzzle": "^7.10",
         "nesbot/carbon": "^3.11",
-        "medboubazine/number_format": "^1.1",
         "illuminate/support": "^12.41",
         "symfony/validator": "^8.0"
     },
